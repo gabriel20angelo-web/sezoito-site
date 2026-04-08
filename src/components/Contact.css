@@ -1,0 +1,133 @@
+.contact-page {
+  padding: 40px 8vw;
+}
+
+.contact-header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 48px;
+  position: relative;
+  z-index: 2;
+}
+
+.contact-content {
+  display: flex;
+  gap: 80px;
+  flex: 1;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+
+.contact-cta {
+  flex: 1;
+}
+
+.contact-cta h3 {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(3rem, 6vw, 5rem);
+  color: #fff;
+  letter-spacing: 0.05em;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.contact-cta p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.5);
+  font-weight: 300;
+  max-width: 400px;
+}
+
+.contact-links {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 0 0 auto;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 18px 24px;
+  text-decoration: none;
+  color: #3ce2ff;
+  border: 1px solid rgba(60, 226, 255, 0.1);
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+  transition: all 0.3s;
+  min-width: 280px;
+}
+
+.contact-link:hover {
+  border-color: #ff1744;
+  background: rgba(255, 23, 68, 0.08);
+  color: #fff;
+}
+
+.link-icon {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 1.2rem;
+  color: #ff1744;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 23, 68, 0.3);
+}
+
+.link-label {
+  font-family: 'Anton', sans-serif;
+  font-size: 1.3rem;
+  letter-spacing: 0.08em;
+  flex: 1;
+}
+
+.link-arrow {
+  font-size: 1.2rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.contact-link:hover .link-arrow {
+  opacity: 1;
+}
+
+.contact-big-text {
+  position: fixed;
+  bottom: -5vh;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: 'Anton', sans-serif;
+  font-size: 20vw;
+  color: #fff;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.contact-footer {
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  color: #3ce2ff;
+  text-align: center;
+  padding: 24px 0;
+  position: relative;
+  z-index: 2;
+}
+
+@media (max-width: 768px) {
+  .contact-content {
+    flex-direction: column;
+    gap: 40px;
+  }
+  .contact-link {
+    min-width: unset;
+    width: 100%;
+  }
+}
